@@ -1,12 +1,12 @@
 {
   "row": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "play": 0,
     "like": 0,
     "inter": 0,
-    "fans": 147,
+    "fans": 150,
     "videos": 0,
-    "totalVideos": 0,
+    "totalVideos": 56,
     "source": "auto",
     "scope": "featured"
   },
@@ -20,5 +20,5 @@
     "BV1fqpu6EE6j: https://www.bilibili.com/video/BV1fqpu6EE6j HTTP 412",
     "BV114s26qEvJ: https://www.bilibili.com/video/BV114s26qEvJ HTTP 412"
   ],
-  "at": "2026-12-03T07:41:18.787Z"
+  "at": "2026-12-04T06:51:51.852Z"
 }
